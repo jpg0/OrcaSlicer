@@ -1,6 +1,8 @@
 #include "MaterialType.hpp"
 
 #include <algorithm>
+#include <vector>
+#include <string>
 
 namespace Slic3r {
 namespace {
@@ -24,6 +26,7 @@ const std::vector<MaterialTypeInfo>& MaterialType::all()
         {"ASA-GF",      240, 300, 50, 65,  1,   0.1 , 100},
         {"ASA-AERO",    240, 280, 50, 65,  1,   0.1 , 100},
         {"BVOH",        190, 240, 0,  70,  1,   0.02, 200},
+        {"CoPE",        190, 240, 0,  45,  1,   0.02, 200},
         {"EVA",         175, 220, 0,  50,  1,   0.02, 200},
         {"FLEX",        210, 230, 0,  50,  0.5, 0.02, 1000},
         {"HIPS",        220, 270, 50, 60,  1,   0.02, 200},
@@ -89,6 +92,7 @@ const std::vector<MaterialTypeInfo>& MaterialType::all()
         {"PVDF",        245, 265, 40, 60,  1,   0.02, 200},
         {"SBS",         195, 250, 0,  55,  1,   0.02, 200},
         {"TPI",         420, 445, 90, 100, 1,   0.02, 200},
+        {"TPS",         230, 290, 0,  50,  0.5, 0.02, 1000},
         {"TPU",         175, 260, 0,  50,  0.5, 0.02, 1000}
     };
 

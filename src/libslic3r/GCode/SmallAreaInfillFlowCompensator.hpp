@@ -1,14 +1,12 @@
 #ifndef slic3r_GCode_SmallAreaInfillFlowCompensator_hpp_
 #define slic3r_GCode_SmallAreaInfillFlowCompensator_hpp_
 
-#include "../libslic3r.h"
 #include "../PrintConfig.hpp"
-#include "../ExtrusionEntity.hpp"
-#include <memory>
+#include "libslic3r/CurveModel.hpp"
+#include <vector>
+#include <cstdint>
 
-namespace tk {
-class spline;
-} // namespace tk
+namespace Slic3r { enum ExtrusionRole : uint8_t; }
 
 namespace Slic3r {
 
@@ -26,8 +24,7 @@ private:
     std::vector<double> eLengths;
     std::vector<double> flowComps;
 
-    // TODO: Cubic Spline
-    std::unique_ptr<tk::spline> flowModel;
+    CurveModel::Interpolator flowModel;
 
     double flow_comp_model(const double line_length);
 
